@@ -1,0 +1,142 @@
+:root {
+    --bg: #0f1724;
+    --panel: #111827;
+    --accent: #06b6d4;
+    --key: #1f2937;
+    --key-2: #374151;
+    --text: #e6eef8;
+    --glass: rgba(255, 255, 255, 0.04);
+}
+
+* {
+    box-sizing: border-box
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(160deg, #071028 0%, #0f1724 100%);
+    font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    color: var(--text);
+    padding: 24px;
+}
+
+.calculator {
+    width: 340px;
+    border-radius: 18px;
+    padding: 20px;
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0.03), rgba(255, 255, 255, 0.01));
+    box-shadow: 0 8px 30px rgba(2, 6, 23, 0.7), inset 0 1px 0 rgba(255, 255, 255, 0.02);
+    backdrop-filter: blur(6px);
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 12px;
+}
+
+.brand h1 {
+    font-size: 14px;
+    margin: 0;
+    font-weight: 600;
+    letter-spacing: 0.4px
+}
+
+.brand .small {
+    font-size: 12px;
+    opacity: 0.7
+}
+
+.display {
+    height: 76px;
+    border-radius: 12px;
+    padding: 12px 16px;
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0.02), rgba(0, 0, 0, 0.06));
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin-bottom: 14px;
+    box-shadow: inset 0 -6px 20px rgba(2, 6, 23, 0.35);
+}
+
+.display .expr {
+    font-size: 14px;
+    color: rgba(230, 238, 248, 0.7);
+    min-height: 18px;
+    text-align: right;
+    overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+}
+
+.display .result {
+    font-size: 28px;
+    font-weight: 600;
+    text-align: right;
+    margin-top: 4px;
+    overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+}
+
+.keys {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+
+button.key {
+    height: 56px;
+    border-radius: 10px;
+    border: 0;
+    font-size: 18px;
+    font-weight: 600;
+    cursor: pointer;
+    background: var(--key);
+    color: var(--text);
+    box-shadow: 0 6px 18px rgba(2, 6, 23, 0.45);
+    transition: transform 0.08s ease, box-shadow 0.08s ease, opacity 0.08s;
+}
+
+button.key:active {
+    transform: translateY(1px)
+}
+
+button.op {
+    background: linear-gradient(180deg, var(--key-2), var(--key));
+}
+
+button.eq {
+    background: linear-gradient(180deg, var(--accent), #028aa6);
+    color: #02141a
+}
+
+button.wide {
+    grid-column: span 2
+}
+
+.muted {
+    opacity: 0.85;
+    font-weight: 600
+}
+
+@media (max-width:380px) {
+    .calculator {
+        width: 92vw
+    }
+
+    .display .result {
+        font-size: 24px
+    }
+
+    button.key {
+        height: 50px;
+        font-size: 16px
+    }
+}

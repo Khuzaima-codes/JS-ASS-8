@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Calculator</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="calculator">
+
+    <div class="display" id="display">
+      <div class="result" id="result"></div>
+    </div>
+
+    <div class="keys">
+      <button class="key op" onclick="deleteAll()">C</button>
+      <button class="key op" onclick="displaying('%')">%</button>
+      <button class="key op" onclick="displaying('/')">÷</button>
+      <button class="key op" onclick="del()"><i class="fa-solid fa-delete-left"></i></button>
+
+      <button class="key" onclick="displaying(7)">7</button>
+      <button class="key" onclick="displaying(8)">8</button>
+      <button class="key" onclick="displaying(9)">9</button>
+      <button class="key op" onclick="displaying('*')">×</button>
+
+      <button class="key" onclick="displaying(4)">4</button>
+      <button class="key" onclick="displaying(5)">5</button>
+      <button class="key" onclick="displaying(6)">6</button>
+      <button class="key op" onclick="displaying('-')">−</button>
+
+      <button class="key" onclick="displaying(1)">1</button>
+      <button class="key" onclick="displaying(2)">2</button>
+      <button class="key" onclick="displaying(3)">3</button>
+      <button class="key op" onclick="displaying('+')">+</button>
+
+      <button class="key wide" onclick="displaying(0)">0</button>
+      <button class="key" onclick="displaying('.')">.</button>
+      <button class="key eq" onclick="answer()">=</button>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
